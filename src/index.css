@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: #1e1e1e;
+  --color-dark-text: #e0e0e0;
+  --color-dark-border: #333;
+  --color-light-bg: #ffffff;
+  --color-light-text: #1a1a1a;
+  --color-light-border: #e5e7eb;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-gray-900 bg-white transition-colors duration-200;
+  }
+  
+  html.dark body {
+    @apply text-dark-text bg-dark-bg;
+  }
+  
+  /* Required CSS variables for theme toggle to work appropriately */
+}
